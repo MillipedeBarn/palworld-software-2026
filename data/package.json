@@ -1,0 +1,16 @@
+{
+  "build": "8np4-35073e",
+  "stack": [
+    "bash",
+    "ruby",
+    "typescript",
+    "csharp"
+  ],
+  "flags": {
+    "core": false,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 545,
+  "rev": "267w-45c6"
+}
